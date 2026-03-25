@@ -1,1 +1,1 @@
-# ClincConnect
+# ClinicConnect
